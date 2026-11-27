@@ -1,0 +1,11 @@
+Type,Product,Started Date,Completed Date,Description,Amount,Fee,Currency,State,Balance
+Transfer,Current,2026-06-01 09:00:00,2026-06-01 09:00:05,Salary Example SRL,3000.00,0.00,RON,COMPLETED,3000.00
+Card Payment,Current,2026-06-05 08:15:00,2026-06-06 02:10:00,StreamBox,-29.99,0.00,RON,COMPLETED,2970.01
+Card Payment,Current,2026-06-10 18:30:00,2026-06-11 09:00:00,Fresh Market,-120.50,0.00,RON,COMPLETED,2849.51
+Transfer,Current,2026-06-15 12:00:00,2026-06-15 12:00:02,To Savings,-500.00,0.00,RON,COMPLETED,2349.51
+Card Payment,Current,2026-07-05 08:15:00,2026-07-06 02:10:00,StreamBox,-29.99,0.00,RON,COMPLETED,2319.52
+Card Payment,Current,2026-07-12 13:20:00,2026-07-13 09:00:00,"Cafe Central, Bucharest",-45.00,0.00,RON,COMPLETED,2274.52
+Card Payment,Current,2026-08-05 08:15:00,2026-08-06 02:10:00,StreamBox,-29.99,0.00,RON,COMPLETED,2244.53
+Card Payment,Current,2026-08-20 17:45:00,2026-08-21 09:00:00,Fresh Market,-99.90,0.00,RON,COMPLETED,2144.63
+Card Payment,Current,2026-08-21 10:00:00,,Book Shop,-60.00,0.00,RON,PENDING,
+Card Payment,Current,not-a-date,2026-08-22 10:00:00,Broken Row,abc,0.00,RON,COMPLETED,0.00
